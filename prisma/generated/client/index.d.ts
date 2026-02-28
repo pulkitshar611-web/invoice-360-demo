@@ -35634,7 +35634,6 @@ export namespace Prisma {
     planId: number | null
     planName: string | null
     billingCycle: string | null
-    currency: string | null
     startDate: Date | null
     status: string | null
     createdAt: Date | null
@@ -35648,7 +35647,6 @@ export namespace Prisma {
     planId: number | null
     planName: string | null
     billingCycle: string | null
-    currency: string | null
     startDate: Date | null
     status: string | null
     createdAt: Date | null
@@ -35662,7 +35660,6 @@ export namespace Prisma {
     planId: number
     planName: number
     billingCycle: number
-    currency: number
     startDate: number
     status: number
     createdAt: number
@@ -35688,7 +35685,6 @@ export namespace Prisma {
     planId?: true
     planName?: true
     billingCycle?: true
-    currency?: true
     startDate?: true
     status?: true
     createdAt?: true
@@ -35702,7 +35698,6 @@ export namespace Prisma {
     planId?: true
     planName?: true
     billingCycle?: true
-    currency?: true
     startDate?: true
     status?: true
     createdAt?: true
@@ -35716,7 +35711,6 @@ export namespace Prisma {
     planId?: true
     planName?: true
     billingCycle?: true
-    currency?: true
     startDate?: true
     status?: true
     createdAt?: true
@@ -35817,7 +35811,6 @@ export namespace Prisma {
     planId: number | null
     planName: string | null
     billingCycle: string
-    currency: string | null
     startDate: Date
     status: string
     createdAt: Date
@@ -35850,7 +35843,6 @@ export namespace Prisma {
     planId?: boolean
     planName?: boolean
     billingCycle?: boolean
-    currency?: boolean
     startDate?: boolean
     status?: boolean
     createdAt?: boolean
@@ -35866,7 +35858,6 @@ export namespace Prisma {
     planId?: boolean
     planName?: boolean
     billingCycle?: boolean
-    currency?: boolean
     startDate?: boolean
     status?: boolean
     createdAt?: boolean
@@ -35889,7 +35880,6 @@ export namespace Prisma {
       planId: number | null
       planName: string | null
       billingCycle: string
-      currency: string | null
       startDate: Date
       status: string
       createdAt: Date
@@ -36270,7 +36260,6 @@ export namespace Prisma {
     readonly planId: FieldRef<"planrequest", 'Int'>
     readonly planName: FieldRef<"planrequest", 'String'>
     readonly billingCycle: FieldRef<"planrequest", 'String'>
-    readonly currency: FieldRef<"planrequest", 'String'>
     readonly startDate: FieldRef<"planrequest", 'DateTime'>
     readonly status: FieldRef<"planrequest", 'String'>
     readonly createdAt: FieldRef<"planrequest", 'DateTime'>
@@ -78377,7 +78366,6 @@ export namespace Prisma {
     planId: 'planId',
     planName: 'planName',
     billingCycle: 'billingCycle',
-    currency: 'currency',
     startDate: 'startDate',
     status: 'status',
     createdAt: 'createdAt',
@@ -81959,7 +81947,6 @@ export namespace Prisma {
     planId?: IntNullableFilter<"planrequest"> | number | null
     planName?: StringNullableFilter<"planrequest"> | string | null
     billingCycle?: StringFilter<"planrequest"> | string
-    currency?: StringNullableFilter<"planrequest"> | string | null
     startDate?: DateTimeFilter<"planrequest"> | Date | string
     status?: StringFilter<"planrequest"> | string
     createdAt?: DateTimeFilter<"planrequest"> | Date | string
@@ -81974,7 +81961,6 @@ export namespace Prisma {
     planId?: SortOrderInput | SortOrder
     planName?: SortOrderInput | SortOrder
     billingCycle?: SortOrder
-    currency?: SortOrderInput | SortOrder
     startDate?: SortOrder
     status?: SortOrder
     createdAt?: SortOrder
@@ -81992,7 +81978,6 @@ export namespace Prisma {
     planId?: IntNullableFilter<"planrequest"> | number | null
     planName?: StringNullableFilter<"planrequest"> | string | null
     billingCycle?: StringFilter<"planrequest"> | string
-    currency?: StringNullableFilter<"planrequest"> | string | null
     startDate?: DateTimeFilter<"planrequest"> | Date | string
     status?: StringFilter<"planrequest"> | string
     createdAt?: DateTimeFilter<"planrequest"> | Date | string
@@ -82007,7 +81992,6 @@ export namespace Prisma {
     planId?: SortOrderInput | SortOrder
     planName?: SortOrderInput | SortOrder
     billingCycle?: SortOrder
-    currency?: SortOrderInput | SortOrder
     startDate?: SortOrder
     status?: SortOrder
     createdAt?: SortOrder
@@ -82029,7 +82013,6 @@ export namespace Prisma {
     planId?: IntNullableWithAggregatesFilter<"planrequest"> | number | null
     planName?: StringNullableWithAggregatesFilter<"planrequest"> | string | null
     billingCycle?: StringWithAggregatesFilter<"planrequest"> | string
-    currency?: StringNullableWithAggregatesFilter<"planrequest"> | string | null
     startDate?: DateTimeWithAggregatesFilter<"planrequest"> | Date | string
     status?: StringWithAggregatesFilter<"planrequest"> | string
     createdAt?: DateTimeWithAggregatesFilter<"planrequest"> | Date | string
@@ -88929,7 +88912,6 @@ export namespace Prisma {
     email: string
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -88944,7 +88926,6 @@ export namespace Prisma {
     planId?: number | null
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -88956,7 +88937,6 @@ export namespace Prisma {
     email?: StringFieldUpdateOperationsInput | string
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -88971,7 +88951,6 @@ export namespace Prisma {
     planId?: NullableIntFieldUpdateOperationsInput | number | null
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -88985,7 +88964,6 @@ export namespace Prisma {
     planId?: number | null
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -88997,7 +88975,6 @@ export namespace Prisma {
     email?: StringFieldUpdateOperationsInput | string
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -89011,7 +88988,6 @@ export namespace Prisma {
     planId?: NullableIntFieldUpdateOperationsInput | number | null
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -95879,7 +95855,6 @@ export namespace Prisma {
     planId?: SortOrder
     planName?: SortOrder
     billingCycle?: SortOrder
-    currency?: SortOrder
     startDate?: SortOrder
     status?: SortOrder
     createdAt?: SortOrder
@@ -95898,7 +95873,6 @@ export namespace Prisma {
     planId?: SortOrder
     planName?: SortOrder
     billingCycle?: SortOrder
-    currency?: SortOrder
     startDate?: SortOrder
     status?: SortOrder
     createdAt?: SortOrder
@@ -95912,7 +95886,6 @@ export namespace Prisma {
     planId?: SortOrder
     planName?: SortOrder
     billingCycle?: SortOrder
-    currency?: SortOrder
     startDate?: SortOrder
     status?: SortOrder
     createdAt?: SortOrder
@@ -123431,7 +123404,6 @@ export namespace Prisma {
     email: string
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -123444,7 +123416,6 @@ export namespace Prisma {
     email: string
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -123539,7 +123510,6 @@ export namespace Prisma {
     planId?: IntNullableFilter<"planrequest"> | number | null
     planName?: StringNullableFilter<"planrequest"> | string | null
     billingCycle?: StringFilter<"planrequest"> | string
-    currency?: StringNullableFilter<"planrequest"> | string | null
     startDate?: DateTimeFilter<"planrequest"> | Date | string
     status?: StringFilter<"planrequest"> | string
     createdAt?: DateTimeFilter<"planrequest"> | Date | string
@@ -149538,7 +149508,6 @@ export namespace Prisma {
     email: string
     planName?: string | null
     billingCycle?: string
-    currency?: string | null
     startDate: Date | string
     status?: string
     createdAt?: Date | string
@@ -149729,7 +149698,6 @@ export namespace Prisma {
     email?: StringFieldUpdateOperationsInput | string
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -149742,7 +149710,6 @@ export namespace Prisma {
     email?: StringFieldUpdateOperationsInput | string
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string
@@ -149755,7 +149722,6 @@ export namespace Prisma {
     email?: StringFieldUpdateOperationsInput | string
     planName?: NullableStringFieldUpdateOperationsInput | string | null
     billingCycle?: StringFieldUpdateOperationsInput | string
-    currency?: NullableStringFieldUpdateOperationsInput | string | null
     startDate?: DateTimeFieldUpdateOperationsInput | Date | string
     status?: StringFieldUpdateOperationsInput | string
     createdAt?: DateTimeFieldUpdateOperationsInput | Date | string

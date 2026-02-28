@@ -506,7 +506,6 @@ exports.Prisma.PlanrequestScalarFieldEnum = {
   planId: 'planId',
   planName: 'planName',
   billingCycle: 'billingCycle',
-  currency: 'currency',
   startDate: 'startDate',
   status: 'status',
   createdAt: 'createdAt',
